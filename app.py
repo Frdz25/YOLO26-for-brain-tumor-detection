@@ -34,12 +34,12 @@ conf_threshold = st.sidebar.slider(
 # )
 
 model_dict = {
-    "YOLO26s Unprocessed": "C:\\Users\\LOQ\\Documents\\Code\\Projects\\Data\\Skripsi\\Models\\YOLO26_Unprocessed.pt",
-    "YOLO26s CLAHE 1.0": "C:\\Users\\LOQ\\Documents\\Code\\Projects\\Data\\Skripsi\\Models\\YOLO26_CLAHE_Clip1.0.pt",
-    "YOLO26s CLAHE 1.5": "C:\\Users\\LOQ\\Documents\\Code\\Projects\\Data\\Skripsi\\Models\\YOLO26_CLAHE_Clip1.5.pt",
-    "YOLO26s CLAHE 2.0": "C:\\Users\\LOQ\\Documents\\Code\\Projects\\Data\\Skripsi\\Models\\YOLO26_CLAHE_Clip2.0.pt",
-    "YOLO26s CLAHE 2.5": "C:\\Users\\LOQ\\Documents\\Code\\Projects\\Data\\Skripsi\\Models\\YOLO26_CLAHE_Clip2.5.pt",
-    "YOLO26s CLAHE 3.0": "C:\\Users\\LOQ\\Documents\\Code\\Projects\\Data\\Skripsi\\Models\\YOLO26_CLAHE_Clip3.0.pt"
+    "YOLO26s Unprocessed": "Models/YOLO26_Unprocessed.pt",
+    "YOLO26s CLAHE 1.0": "Models/YOLO26_CLAHE_Clip1.0.pt",
+    "YOLO26s CLAHE 1.5": "Models/YOLO26_CLAHE_Clip1.5.pt",
+    "YOLO26s CLAHE 2.0": "Models/YOLO26_CLAHE_Clip2.0.pt",
+    "YOLO26s CLAHE 2.5": "Models/YOLO26_CLAHE_Clip2.5.pt",
+    "YOLO26s CLAHE 3.0": "Models/YOLO26_CLAHE_Clip3.0.pt"
 }
 
 # Dropdown pilihan model (Default index 0 = Unprocessed)
